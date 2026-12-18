@@ -1,0 +1,19 @@
+step,count
+exact duplicate rows dropped,20
+repeated admission_id dropped,13
+hospital_site lower-case labels fixed,38
+'Resp. disease' -> Respiratory,29
+age 151 set to missing,17
+negative heart rate set to missing,16
+bmi x10 (e.g. 260) divided by 10,23
+temperature in F converted to C,24
+spo2 given as fraction -> x100,22
+missing los filled from dates,21
+  of which date gap = los + 3 days exactly,20
+  of which discharge before admission,14
+rows dropped: los/dates disagree or discharge before admission,34
+check: patients with >1 recorded sex,0
+check: patients with birth year varying >1y,0
+check: same patient + same admission date (rows),16
+check: next admission starts before previous discharge,62
+check: chronic_disease_count > comorbidity_count,1095

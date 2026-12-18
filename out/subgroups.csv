@@ -1,0 +1,26 @@
+var,level,n,mean_los,mae,rmse,bias
+hospital_site,Central,321,4.2,1.56,1.97,-0.09
+hospital_site,East,216,4.21,1.49,1.85,-0.26
+hospital_site,North,239,3.91,1.41,1.79,0.06
+hospital_site,South,181,4.49,1.65,2.03,-0.01
+hospital_site,West,126,4.05,1.5,1.84,-0.04
+age_grp,<40,339,3.09,1.46,1.84,0.14
+age_grp,40-64,349,4.14,1.47,1.83,-0.08
+age_grp,65-79,231,5.12,1.63,2.04,-0.24
+age_grp,80+,161,5.13,1.63,2.01,-0.25
+age_grp,missing,3,4.0,0.94,0.94,-0.94
+triage_acuity,High,249,5.18,1.45,1.86,-0.06
+triage_acuity,Low,318,3.52,1.57,1.93,0.1
+triage_acuity,Moderate,516,4.07,1.53,1.91,-0.18
+sex,Female,538,4.12,1.58,1.95,0.02
+sex,Male,545,4.22,1.47,1.86,-0.16
+admission_type,Elective,325,3.78,1.57,1.99,-0.16
+admission_type,Emergency,524,4.36,1.44,1.82,-0.05
+admission_type,Urgent,234,4.26,1.64,1.97,-0.01
+insurance_type,Private,363,4.11,1.49,1.87,-0.07
+insurance_type,Public,365,4.08,1.58,1.96,-0.09
+insurance_type,Self-pay,355,4.3,1.5,1.88,-0.06
+discharge_disposition (retrospective),Against advice,46,4.0,1.57,1.86,0.14
+discharge_disposition (retrospective),Home,910,4.19,1.52,1.91,-0.09
+discharge_disposition (retrospective),Other,53,4.06,1.65,2.0,-0.08
+discharge_disposition (retrospective),Transfer,74,4.05,1.45,1.84,-0.03

@@ -1,0 +1,4 @@
+model,cv_mae,cv_mae_sd,test_mae,test_rmse
+baseline,1.811,0.041,1.798,2.229
+ridge,1.563,0.05,1.523,1.904
+hgb,1.582,0.043,1.542,1.919

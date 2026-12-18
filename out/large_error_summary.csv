@@ -1,0 +1,6 @@
+,top50,rest
+mean_actual_los,6.04,4.08
+share_under_predicted,0.7,0.49
+mean_procedures (post-admission),4.8,3.68
+mean_comorbidities,1.44,1.61
+share_high_triage,0.24,0.23

@@ -1,0 +1,11 @@
+admission_id,los_days,pred,err,age_years,admission_type,triage_acuity,primary_condition,hospital_site,comorbidity_count,crp_mg_l,discharge_disposition,procedure_count
+ADM000534,9.0,2.42,-6.58,23.0,Elective,Moderate,Gastrointestinal,South,1,4.3,Home,5
+ADM001738,8.0,1.89,-6.11,37.0,Elective,Moderate,Respiratory,North,1,3.2,Home,6
+ADM001958,10.0,4.06,-5.94,67.0,Emergency,Moderate,Cardiovascular,Central,2,4.7,Other,9
+ADM003244,10.0,4.28,-5.72,74.0,Elective,High,Gastrointestinal,Central,1,,Home,5
+ADM004183,8.0,2.51,-5.49,30.0,Emergency,Moderate,Neurological,West,0,,Home,6
+ADM005234,0.0,5.4,5.4,43.0,Emergency,High,Orthopedic,Central,2,17.5,Home,0
+ADM002409,9.0,3.73,-5.27,35.0,Elective,Low,Gastrointestinal,Central,5,11.6,Home,7
+ADM004776,10.0,4.77,-5.23,73.0,Urgent,Low,Infection,East,2,,Home,6
+ADM005241,9.0,3.83,-5.17,39.0,Emergency,Moderate,Cardiovascular,West,2,5.6,Home,7
+ADM004037,8.0,2.88,-5.12,63.0,Emergency,Low,Orthopedic,North,0,5.9,Home,7

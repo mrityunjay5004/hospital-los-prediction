@@ -1,0 +1,7 @@
+model,test_set,n,mae,rmse
+baseline,all later admissions,1352,1.82,2.287
+baseline,"later, new patients only",222,1.635,2.073
+ridge,all later admissions,1352,1.582,1.962
+ridge,"later, new patients only",222,1.535,1.912
+hgb,all later admissions,1352,1.586,1.968
+hgb,"later, new patients only",222,1.536,1.916
